@@ -1,0 +1,15 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Transparent fill -->
+    <solid android:color="@android:color/transparent" />
+
+    <!-- Optional: Light white border -->
+    <stroke
+        android:width="2dp"
+        android:color="#80FFFFFF" /> <!-- 50% white -->
+
+    <size
+        android:width="50dp"
+        android:height="50dp" />
+</shape>
